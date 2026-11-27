@@ -18,7 +18,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 <br>
-
+ 
 <p align="center">
   <a href="#-about-this-repository">About</a> •
   <a href="#-the-19-core-modules">19 Core Modules</a> •
